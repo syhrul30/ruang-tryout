@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang Tryout SKD pindah alamat</title>
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+background:#0b0f14;color:#e6edf3;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:24px}
+.box{max-width:460px;text-align:center;background:#121a24;border:1px solid #1e2b3a;border-radius:16px;padding:28px 24px}
+h1{font-size:19px;margin:0 0 10px}
+p{font-size:14px;line-height:1.6;color:#9fb0c3;margin:0 0 18px}
+a.go{display:inline-block;background:#2f81f7;color:#fff;text-decoration:none;font-weight:600;
+font-size:14px;padding:11px 20px;border-radius:10px}
+small{display:block;margin-top:16px;color:#64748b;font-size:12px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Ruang Tryout SKD pindah alamat</h1>
+<p>Alamatnya sekarang lebih pendek. Kamu sedang dialihkan otomatis&hellip; Kalau tidak pindah dalam 3 detik, tekan tombol di bawah.</p>
+<a class="go" id="go" href="https://ruangtryout.github.io/">Buka alamat baru</a>
+<small>Simpan alamat baru ini supaya tidak lewat halaman ini lagi.</small>
+</div>
+<script>
+(function(){
+  var tujuan = "https://ruangtryout.github.io/" + location.search + location.hash;
+  document.getElementById("go").href = tujuan;
+  setTimeout(function(){ location.replace(tujuan); }, 1200);
+})();
+</script>
+</body>
+</html>
